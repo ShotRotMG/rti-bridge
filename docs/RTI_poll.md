@@ -151,7 +151,7 @@ template:
 Expanded “Phone” Dashboard — Per-zone controls (Power, Source, Volume, Bass, Treble) with responsive sliders and optimistic ± buttons.
 
 Compact “At-a-Glance” Dashboard — Single-line status for all 16 zones + Sonos favorites dropdown for fast starts.
-UI prerequisites: HACS + custom:button-card (resource added as Module).
+UI prerequisites: HACS in Home Assistant <2026.11, Marketplace in 2026.11 or above + custom:button-card (resource added as Module).
 
 📡 MQTT API
 
